@@ -1,6 +1,6 @@
-# ARM-Based Real-Time Digital Automotive Instrument Cluster
+# 🚗 ARM-Based Real-Time Digital Automotive Instrument Cluster
 
-## Project Overview
+## 📌 Project Overview
 
 The **ARM-Based Real-Time Digital Automotive Instrument Cluster** is an embedded systems project developed using two LPC2129 microcontrollers based on the ARM7TDMI-S architecture.
 
@@ -8,14 +8,14 @@ The system uses **Controller Area Network (CAN)** communication to exchange vehi
 
 The project focuses on automotive parameter monitoring, sensor interfacing, data acquisition, interrupt handling and inter-controller communication using Embedded C.
 
-## System Architecture
+## 🏗️ System Architecture
 
 The project consists of two LPC2129 development boards communicating through the CAN protocol.
 
 - **Node A – Data Acquisition and Transmission:** Handles sensor interfacing, input operations, data processing and CAN data transmission.
 - **Node B – Data Reception and Monitoring:** Receives CAN messages and handles the corresponding data processing and monitoring operations.
 
-## Hardware Requirements
+## 🔧 Hardware Requirements
 
 - LPC2129 ARM7 Development Boards (2)
 - LM35 Temperature Sensor
@@ -25,15 +25,15 @@ The project consists of two LPC2129 development boards communicating through the
 - UART-to-USB Converter
 - Connecting Wires and Supporting Components
 
-## Software Requirements
+## 💻 Software Requirements
 
-- **Programming Language:** Embedded C
-- **IDE:** Keil µVision
-- **Microcontroller Programming Tool:** Flash Magic
-- **Microcontroller:** LPC2129
-- **Processor Architecture:** ARM7TDMI-S
+- Embedded C
+- Keil µVision IDE
+- Flash Magic
+- LPC2129 Microcontroller
+- ARM7TDMI-S Architecture
 
-## Key Features and Implementations
+## ⚙️ Key Features and Implementations
 
 - **CAN Communication:** Data exchange between two LPC2129 microcontrollers using the CAN protocol.
 - **Sensor Interfacing:** Interfacing automotive-related sensors for parameter monitoring.
@@ -44,7 +44,7 @@ The project consists of two LPC2129 development boards communicating through the
 - **External Interrupts:** Handling external events through interrupt mechanisms.
 - **Fuel Monitoring:** Fuel sensor interfacing and related data processing.
 
-## Communication Protocol
+## 📡 Communication Protocol
 
 The Controller Area Network (CAN) protocol is used for communication between Node A and Node B.
 
@@ -53,7 +53,7 @@ The Controller Area Network (CAN) protocol is used for communication between Nod
 - **Data Exchange:** CAN identifiers, Data Length Code (DLC) and data fields.
 - **Interface:** CAN transceiver modules.
 
-## Repository Structure
+## 📂 Repository Structure
 
 ```text
 ARM-Based-Automotive-Instrument-Cluster/
@@ -81,7 +81,7 @@ ARM-Based-Automotive-Instrument-Cluster/
 └── .gitignore
 ```
 
-## Node A – Source File Description
+## 📝 Node A – Source File Description
 
 | File | Description |
 |---|---|
@@ -94,7 +94,7 @@ ARM-Based-Automotive-Instrument-Cluster/
 | `header.h` | Header file containing declarations, definitions and macros |
 | `uart0_driver.c` | UART0 serial communication driver |
 
-## Node B – Source File Description
+## 📝 Node B – Source File Description
 
 | File | Description |
 |---|---|
@@ -106,7 +106,7 @@ ARM-Based-Automotive-Instrument-Cluster/
 | `timer_intr.c` | Timer interrupt implementation |
 | `uart0_driver.c` | UART0 serial communication driver |
 
-## Learning Outcomes
+## 🎯 Learning Outcomes
 
 Through this project, I gained hands-on experience in:
 
@@ -119,7 +119,7 @@ Through this project, I gained hands-on experience in:
 - Multi-node embedded system development.
 - Automotive embedded system concepts.
 
-## Development Environment
+## 🛠️ Development Environment
 
 | Parameter | Details |
 |---|---|
@@ -127,12 +127,12 @@ Through this project, I gained hands-on experience in:
 | Processor Architecture | ARM7TDMI-S |
 | Programming Language | Embedded C |
 | IDE | Keil µVision |
-| Programming Tool | Flash Magic |
+| Flash Programming Tool | Flash Magic |
 | Communication Protocol | CAN |
 | CAN Baud Rate | 125 kbps |
 | Number of Nodes | 2 |
 
-## Project Status
+## ✅ Project Status
 
 **Completed**
 
@@ -140,6 +140,6 @@ Successfully implemented an ARM-based real-time automotive instrument cluster us
 
 ---
 
-**Author:** Chandrakala Peddakotla
+**👩‍💻 Author:** Chandrakala Peddakotla
 
 *Exploring Embedded Systems, ARM Microcontrollers and Automotive Electronics.*
